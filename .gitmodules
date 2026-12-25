@@ -1,0 +1,96 @@
+[submodule "agy/agy-hub"]
+	path = agy/agy-hub
+	url = https://github.com/pengzuhao/agy-hub.git
+[submodule "agy/agy-memloom"]
+	path = agy/agy-memloom
+	url = https://github.com/pengzuhao/agy-memloom.git
+[submodule "openMacos/openAgentdock"]
+	path = openMacos/openAgentdock
+	url = https://github.com/pengzuhao/openAgentdock.git
+[submodule "openMacos/openBarscale"]
+	path = openMacos/openBarscale
+	url = https://github.com/pengzuhao/barscale.git
+[submodule "openMacos/openBartrim"]
+	path = openMacos/openBartrim
+	url = https://github.com/pengzuhao/openBartrim.git
+[submodule "openMacos/openClipvault"]
+	path = openMacos/openClipvault
+	url = https://github.com/pengzuhao/openClipvault.git
+[submodule "openMacos/openDevsweep"]
+	path = openMacos/openDevsweep
+	url = https://github.com/pengzuhao/openDevsweep.git
+[submodule "openMacos/openMacops"]
+	path = openMacos/openMacops
+	url = https://github.com/pengzuhao/openMacops.git
+[submodule "openMacos/openMediadrop"]
+	path = openMacos/openMediadrop
+	url = https://github.com/pengzuhao/openMediadrop.git
+[submodule "openMacos/openProxylens"]
+	path = openMacos/openProxylens
+	url = https://github.com/pengzuhao/openProxylens.git
+[submodule "openMacos/openScreenghost"]
+	path = openMacos/openScreenghost
+	url = https://github.com/pengzuhao/openScreenghost.git
+[submodule "openMacos/openSlimdrop"]
+	path = openMacos/openSlimdrop
+	url = https://github.com/pengzuhao/openSlimdrop.git
+[submodule "openMacos/openSnapguard"]
+	path = openMacos/openSnapguard
+	url = https://github.com/pengzuhao/openSnapguard.git
+[submodule "openMacos/openSoundtap"]
+	path = openMacos/openSoundtap
+	url = https://github.com/pengzuhao/openSoundtap.git
+[submodule "openMacos/openTablelite"]
+	path = openMacos/openTablelite
+	url = https://github.com/pengzuhao/openTablelite.git
+[submodule "openMacos/openTermdock"]
+	path = openMacos/openTermdock
+	url = https://github.com/pengzuhao/openTermdock.git
+[submodule "openIos/openCleanshare"]
+	path = openIos/openCleanshare
+	url = https://github.com/pengzuhao/openCleanshare.git
+[submodule "openIos/openLanplay"]
+	path = openIos/openLanplay
+	url = https://github.com/pengzuhao/openLanplay.git
+[submodule "openIos/openPocketops"]
+	path = openIos/openPocketops
+	url = https://github.com/pengzuhao/openPocketops.git
+[submodule "openIos/openPocketssh"]
+	path = openIos/openPocketssh
+	url = https://github.com/pengzuhao/openPocketssh.git
+[submodule "openIos/openReadlocal"]
+	path = openIos/openReadlocal
+	url = https://github.com/pengzuhao/openReadlocal.git
+[submodule "openIos/openSafarikit"]
+	path = openIos/openSafarikit
+	url = https://github.com/pengzuhao/openSafarikit.git
+[submodule "openIos/openScanvault"]
+	path = openIos/openScanvault
+	url = https://github.com/pengzuhao/openScanvault.git
+[submodule "openIos/openTimeblock"]
+	path = openIos/openTimeblock
+	url = https://github.com/pengzuhao/openTimeblock.git
+[submodule "openAndroid/openAlerthub"]
+	path = openAndroid/openAlerthub
+	url = https://github.com/pengzuhao/openAlerthub.git
+[submodule "openAndroid/openDroidssh"]
+	path = openAndroid/openDroidssh
+	url = https://github.com/pengzuhao/openDroidssh.git
+[submodule "openAndroid/openDualfiles"]
+	path = openAndroid/openDualfiles
+	url = https://github.com/pengzuhao/openDualfiles.git
+[submodule "openAndroid/openFocussound"]
+	path = openAndroid/openFocussound
+	url = https://github.com/pengzuhao/openFocussound.git
+[submodule "openAndroid/openNetlens"]
+	path = openAndroid/openNetlens
+	url = https://github.com/pengzuhao/openNetlens.git
+[submodule "openAndroid/openScandroid"]
+	path = openAndroid/openScandroid
+	url = https://github.com/pengzuhao/openScandroid.git
+[submodule "openAndroid/openShizubox"]
+	path = openAndroid/openShizubox
+	url = https://github.com/pengzuhao/openShizubox.git
+[submodule "openAndroid/openWavelocal"]
+	path = openAndroid/openWavelocal
+	url = https://github.com/pengzuhao/openWavelocal.git
